@@ -1,0 +1,32 @@
+=== test-01
+Patient: {{PERSON|Ethan Anderson}}
+Date of birth: {{DOB|1979-11-02}}
+MRN {{ID|00519922}}
+Lab results reviewed 2026-12-02; no changes to medication.
+=== test-02
+Dear {{PERSON|Olivia}},
+We charged {{CARD|5555 5555 5555 4444}} for the annual plan on 2026-11-30. Questions? Reply to this email or call {{PHONE|(646) 555-0112}}.
+Thanks,
+{{PERSON|Marco Bellini}}
+=== test-03
+Name: {{PERSON|Hannah Schmidt}}
+SSN: {{SSN|523-61-7740}}
+Address: {{ADDRESS|1200 Harbor Avenue}}, Portland, OR 97201
+Employee ID: {{ID|E-31877}}
+=== test-04
+Firewall blocked repeated requests from {{IP|198.51.100.7}} and {{IP|198.51.100.23}} between 02:00 and 02:15. No customer data was accessed.
+=== test-05
+Hi {{PERSON|Noah}},
+The supplier asked us to pay IBAN {{IBAN|DE89 3704 0044 0532 0130 00}}. Can you confirm this matches their bank letter before we send 4,200 EUR?
+Cheers,
+{{PERSON|Emma Johnson}}
+=== test-06
+Quarterly summary: tickets down 14%, response time 3.2 hours, CSAT 4.6. The new routing rules went live on 2026-10-01.
+=== test-07
+Ms. {{PERSON|Alvarez}} called about the duplicate charge. I told her we'd reverse it within 5 business days. Her callback number is {{PHONE|312-555-0177}}.
+=== test-08
+Shipping label: {{PERSON|Lily Young}}, {{ADDRESS|25 Maple Drive}}, Austin, TX 73301. Order 99812, 2 items.
+=== test-09
+Reminder from {{PERSON|Jack Hall}}: the vendor portal password expires on 2026-12-31. Do not share it by email; contact it-help@example.com for a reset.
+=== test-10
+Account #{{ID|88213045}} belongs to {{PERSON|Benjamin Harris}}, born on {{DOB|03/14/1988}}. Please verify identity before discussing the balance.

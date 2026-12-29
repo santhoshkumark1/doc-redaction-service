@@ -1,0 +1,129 @@
+{
+  "overall": {
+    "precision": 1.0,
+    "recall": 0.583,
+    "tp": 14,
+    "fp": 0,
+    "fn": 10
+  },
+  "leaked_char_rate": 0.3624,
+  "over_redacted_char_rate": 0.0,
+  "per_type": {
+    "PERSON": {
+      "precision": 1.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 10
+    },
+    "PHONE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "SSN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "CARD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "IBAN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "IP": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "DOB": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "ID": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "misses": [
+    {
+      "doc": "test-01",
+      "type": "PERSON",
+      "text": "Ethan Anderson"
+    },
+    {
+      "doc": "test-02",
+      "type": "PERSON",
+      "text": "Olivia"
+    },
+    {
+      "doc": "test-02",
+      "type": "PERSON",
+      "text": "Marco Bellini"
+    },
+    {
+      "doc": "test-03",
+      "type": "PERSON",
+      "text": "Hannah Schmidt"
+    },
+    {
+      "doc": "test-05",
+      "type": "PERSON",
+      "text": "Noah"
+    },
+    {
+      "doc": "test-05",
+      "type": "PERSON",
+      "text": "Emma Johnson"
+    },
+    {
+      "doc": "test-07",
+      "type": "PERSON",
+      "text": "Alvarez"
+    },
+    {
+      "doc": "test-08",
+      "type": "PERSON",
+      "text": "Lily Young"
+    },
+    {
+      "doc": "test-09",
+      "type": "PERSON",
+      "text": "Jack Hall"
+    },
+    {
+      "doc": "test-10",
+      "type": "PERSON",
+      "text": "Benjamin Harris"
+    }
+  ],
+  "false_positives": []
+}

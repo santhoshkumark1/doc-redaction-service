@@ -1,0 +1,84 @@
+{
+  "overall": {
+    "precision": 1.0,
+    "recall": 0.958,
+    "tp": 23,
+    "fp": 0,
+    "fn": 1
+  },
+  "leaked_char_rate": 0.0348,
+  "over_redacted_char_rate": 0.0,
+  "per_type": {
+    "PERSON": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "tp": 9,
+      "fp": 0,
+      "fn": 1
+    },
+    "PHONE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "SSN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "CARD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "IBAN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "IP": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "DOB": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "ID": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "misses": [
+    {
+      "doc": "test-08",
+      "type": "PERSON",
+      "text": "Lily Young"
+    }
+  ],
+  "false_positives": []
+}

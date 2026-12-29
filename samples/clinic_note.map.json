@@ -1,0 +1,104 @@
+{
+  "[PERSON_1]": {
+    "type": "PERSON",
+    "value_hmac": "6fe9518a99eff27f",
+    "length": 11,
+    "occurrences": [
+      [
+        9,
+        20
+      ],
+      [
+        195,
+        200
+      ]
+    ],
+    "sources": [
+      "context"
+    ]
+  },
+  "[DOB_1]": {
+    "type": "DOB",
+    "value_hmac": "07e1927a3406f698",
+    "length": 10,
+    "occurrences": [
+      [
+        26,
+        36
+      ]
+    ],
+    "sources": [
+      "rule"
+    ]
+  },
+  "[ID_1]": {
+    "type": "ID",
+    "value_hmac": "32796c0b25889036",
+    "length": 8,
+    "occurrences": [
+      [
+        41,
+        49
+      ]
+    ],
+    "sources": [
+      "rule"
+    ]
+  },
+  "[EMAIL_1]": {
+    "type": "EMAIL",
+    "value_hmac": "0717498c0f2c087b",
+    "length": 23,
+    "occurrences": [
+      [
+        78,
+        101
+      ]
+    ],
+    "sources": [
+      "rule"
+    ]
+  },
+  "[PHONE_1]": {
+    "type": "PHONE",
+    "value_hmac": "0773a8fcb39b8c6b",
+    "length": 14,
+    "occurrences": [
+      [
+        105,
+        119
+      ]
+    ],
+    "sources": [
+      "rule"
+    ]
+  },
+  "[CARD_1]": {
+    "type": "CARD",
+    "value_hmac": "ea992ede95af251f",
+    "length": 19,
+    "occurrences": [
+      [
+        134,
+        153
+      ]
+    ],
+    "sources": [
+      "rule"
+    ]
+  },
+  "[PERSON_2]": {
+    "type": "PERSON",
+    "value_hmac": "cc7e490ca30af87c",
+    "length": 10,
+    "occurrences": [
+      [
+        219,
+        229
+      ]
+    ],
+    "sources": [
+      "context"
+    ]
+  }
+}

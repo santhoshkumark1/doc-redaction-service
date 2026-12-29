@@ -1,0 +1,6 @@
+Patient: [PERSON_1]
+DOB: [DOB_1]
+MRN [ID_1]
+Seen on 2026-11-04. Contact [EMAIL_1] or [PHONE_1].
+Card on file [CARD_1]; billing questions go to 1-800-555-0100.
+[PERSON_1] asked whether Dr. [PERSON_2] can see her next week.
